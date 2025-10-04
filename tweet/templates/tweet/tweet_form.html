@@ -1,0 +1,25 @@
+{{% extends "base.html" %}
+
+{% block title %}
+tweet page
+{% endblock %}
+
+{% block content %}
+<h1 class="text-center text-white mt-4">Welcome to first django project</h1>
+<h2>
+    {% if form.instance.pk  %}
+     Edit Tweet
+    {% else  %}
+      Create Tweet
+    {% endif %}
+
+    <form  method="post" enctype="multipart/form-data" class="form" >
+        {% csrf_token %}
+        {{form.as_p}}
+        <button class="btn btn-warning" type="submit">New Tweet </button>
+        <a href="{% url 'tweet_list' %}"> <h3>BACK</h3> </a> 
+
+    </form>
+
+</h2>
+{% endblock %}

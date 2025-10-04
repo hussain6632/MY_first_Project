@@ -1,0 +1,21 @@
+# Byte-compiled / object files
+__pycache__/
+*.pyc
+*.o
+*.so
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Django specific
+*.log
+local_settings.py
+db.sqlite3
+/media
+/static_root # If you ran collectstatic
+
+# Operating System files
+.DS_Store
+Thumbs.db
